@@ -1,35 +1,88 @@
-# Hey there, I'm Kishan! 👋
+# Hey there, I'm Kishan!
 
-⁕ BE Computer Science Engineering Student
+### Aspiring Java Full Stack Developer | BE Computer Science Engineering Student
 
-⁕ Aspiring Java Full Stack Developer
+I'm a Computer Science Engineering student passionate about building practical web applications and developing strong backend development skills.
 
-⁕ Currently learning and improving my skills in Java, React, Tailwind CSS, and Git/GitHub.
+- Interested in Java Full Stack Development.
+- Enjoy building real-world projects and learning by doing.
+- Currently strengthening my skills in Java, SQL, and backend development.
+- Working towards becoming a skilled Java Full Stack Developer.
 
-⁕ I enjoy building projects and learning by doing.
+## Technical Skills
 
+**Programming Languages**
+- Java
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- SQL
 
+**Frontend Development**
+- React.js
+- Tailwind CSS
+- React Router DOM
 
-- **Languages:** Java, JavaScript, HTML, CSS, SQL
-- **Frontend:** React, Tailwind CSS
-- **Tools:** Git, GitHub, VS Code, Vite
+**Backend & Database**
+- Supabase
+- PostgreSQL
+- REST API Integration
+
+**Tools & Platforms**
+- Git
+- GitHub
+- VS Code
+- Vite
+- Vercel
 
 ## Projects
 
- ⁕ YouTube Clone — A video browsing interface built with React.
- ⁕ Crypto Project — Coming soon!
+### 1. Project Management SaaS
 
-## 🎯 Current Goals
+A full-stack project management application featuring project and task management, team management, interactive dashboards, reports, and an AI assistant.
 
-⁕ Strengthen my Java programming skills.
-⁕ Build better React projects.
-⁕ Learn Spring Boot, SQL, and database management.
-⁕ Become a Java Full Stack Developer.
+**Technologies:** React.js, JavaScript, Tailwind CSS, Supabase, PostgreSQL, Google Gemini API, Recharts.
 
-##  Connect With Me
+- [GitHub Repository](https://github.com/KishanShriVathsen/Project-Management-SaaS)
+- [Live Demo](https://project-management-saas-gamma.vercel.app)
 
-⁕ GitHub: [@KishanShriVathsen](https://github.com/KishanShriVathsen)
+### 2. Crypto Tracker
+
+A cryptocurrency tracking application that displays cryptocurrency information, market data, and individual coin details.
+
+**Technologies:** React.js, JavaScript, Tailwind CSS, CoinGecko API, Recharts.
+
+- [GitHub Repository](https://github.com/KishanShriVathsen/crypto-tracker)
+- [Live Demo](https://crypto-tracker-xi-lemon.vercel.app)
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KishanShriVathsen&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KishanShriVathsen&layout=compact&theme=transparent&hide_border=true)
+
+## Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=KishanShriVathsen&theme=transparent&hide_border=true)
+
+## Profile Views
+
+![Profile Views](https://komarev.com/ghpvc/?username=KishanShriVathsen&label=Profile%20Views&color=blue&style=flat)
+
+## Current Learning Goals
+
+- Strengthen Core Java and Object-Oriented Programming.
+- Master SQL and database management.
+- Learn JDBC and Java backend development.
+- Progress towards Spring and Spring Boot.
+- Improve problem-solving skills through DSA and LeetCode.
+- Build more practical full-stack applications.
+
+## Connect With Me
+
+- **GitHub:** [KishanShriVathsen](https://github.com/KishanShriVathsen)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
 
 ---
 
-⭐ *Learning every day. Building one project at a time.*
+*Learning continuously. Building consistently. Growing one project at a time.*
