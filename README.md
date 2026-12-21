@@ -81,7 +81,7 @@ A cryptocurrency tracking application that displays cryptocurrency information, 
 ## Connect With Me
 
 - **GitHub:** [KishanShriVathsen](https://github.com/KishanShriVathsen)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kishan-shri-vathsen-m-a20808391?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
