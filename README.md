@@ -74,7 +74,7 @@ A cryptocurrency tracking application that displays cryptocurrency information, 
 - Build more practical full-stack applications.
 
 ## Connect With Me
-- **Portfolio:** [Visit My Portfolio](https://github.com/KishanShriVathsen/portfolio)
+- **Portfolio:** [Visit My Portfolio](https://kishan-portfolio-g0mowpsnl-red-x2.vercel.app/)
 - **GitHub:** [KishanShriVathsen](https://github.com/KishanShriVathsen)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kishan-shri-vathsen-m-a20808391?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
