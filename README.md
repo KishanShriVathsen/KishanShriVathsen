@@ -55,11 +55,6 @@ A cryptocurrency tracking application that displays cryptocurrency information, 
 - [GitHub Repository](https://github.com/KishanShriVathsen/crypto-tracker)
 - [Live Demo](https://crypto-tracker-xi-lemon.vercel.app)
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KishanShriVathsen&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KishanShriVathsen&layout=compact&theme=transparent&hide_border=true)
 
 ## Contribution Streak
 
